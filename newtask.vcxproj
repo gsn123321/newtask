@@ -139,7 +139,6 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="MyArray.cpp" />
     <ClCompile Include="newtask.cpp" />
   </ItemGroup>
   <ItemGroup>
