@@ -70,7 +70,7 @@ template<typename T>
 void MyArray<T>::insertAt(int index, T value)
 {
     if (index < 0 || index > size) {
-        std::cout << "Wrong index!\n";
+        std::cout << "wrong index!\n";
         return;
     }
 
@@ -90,7 +90,7 @@ template<typename T>
 void MyArray<T>::removeAt(int index)
 {
     if (index < 0 || index >= size) {
-        std::cout << "Wrong index!\n";
+        std::cout << "wrong index\n";
         return;
     }
 
